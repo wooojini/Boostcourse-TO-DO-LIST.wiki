@@ -96,4 +96,15 @@
    </ul>
 </br>
 </details>
+<details>
+    <summary>WEB API</summary>
+<br>
+   <ul>
+    <li><a href='https://www.edwith.org/boostcourse-web/lecture/16740/'>REST API</a></li>
+    <li><a href='https://www.edwith.org/boostcourse-web/lecture/16741/'>WEB API</a></li>
+    <li><a href='https://www.edwith.org/boostcourse-web/lecture/254323/'>Web API 실습-1</a></li>
+    <li><a href='https://www.edwith.org/boostcourse-web/lecture/254324/'>Web API 실습-2</a></li>
+   </ul>
+</br>
+</details>
 
